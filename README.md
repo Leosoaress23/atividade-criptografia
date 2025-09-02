@@ -1,7 +1,7 @@
 # Atividade de Criptografia - Shift 7
 
 ## Palavra original
-sintaxe
+.......
 
 ## Palavra criptografada (Shift 7)
 zpuhael
